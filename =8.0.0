@@ -1,0 +1,7 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspaces/laboratorio-testes-github
+plugins: platformdirs-4.14.0, anyio-4.15.1
+collected 0 items
+
+============================ no tests ran in 0.03s =============================
